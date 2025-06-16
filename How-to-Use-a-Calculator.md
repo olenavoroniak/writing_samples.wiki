@@ -49,7 +49,7 @@ To perform a calculation:
 Depending on your Calculator app version, you might have access to scientific functions:
 
 - **Square root (√)**: Calculates the square root of a number.  
-- **Exponentiation (^ or xⁿ)**: Raises a number to a power.  
+- **Exponentiation (^ or x<sup>n</sup>)**: Raises a number to a power.  
 - **Trigonometric functions**: sin, cos, tan (in degrees or radians).  
 - **Logarithmic functions**: log, ln.  
 - **Memory functions**: M+, M-, MR, MC (store and recall numbers).
